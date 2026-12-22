@@ -20,3 +20,9 @@ cat ~/.ssh/id_ed25519.pub
 go setting
 access / ssh 
 new ssh past the key and name it 
+
+
+
+# clear ur settings
+git config --global --unset user.name
+git config --global --unset user.email
